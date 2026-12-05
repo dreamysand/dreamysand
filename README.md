@@ -1,5 +1,5 @@
 <div align="center">
-&#x20; <img src="Tri-Band Megumin Magic Banner.png" width="100%" alt="DreamySand - KonoSuba Theme"/>
+&#x20; <img src="https://static.wikia.nocookie.net/konosuba/images/8/8b/What_Did_Megumin_Do.jpg/revision/latest/scale-to-width-down/1000?cb=20250715224709" width="100%" alt="DreamySand - KonoSuba Theme"/>
 </div>
 
 <br/>
